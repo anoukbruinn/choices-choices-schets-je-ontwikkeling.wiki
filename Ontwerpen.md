@@ -1,6 +1,18 @@
 ## Spinnenweb
 
+<img width="650" alt="Scherm­afbeelding 2023-10-30 om 15 12 50" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/d5fa66fc-ed58-4dbf-aef9-260f8da0ccca">
+
+
+
 ## Tijdlijn
+
+Tijdens mijn stage wil ik graag meer leren over frameworks, cms en Js. daarna wil ik mijn meesterproef bij mijn stage afronden en studeer ik daarna af.
+
+<img width="650" alt="Scherm­afbeelding 2023-10-30 om 15 13 46" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/22c332a4-0268-4ee5-8a70-d6de2c267218">
+
 
 ## Waar ben ik over een jaar
 
+Ik hoop dat ik na mijn stage daar kan blijven werken als het me bevalt zodat ik kan sparen om samen met mijn vriend een huis te kopen. 
+
+<img width="650" alt="Scherm­afbeelding 2023-10-30 om 15 13 59" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/e306eb65-949e-4d40-8b7f-64c2200d51c2">
