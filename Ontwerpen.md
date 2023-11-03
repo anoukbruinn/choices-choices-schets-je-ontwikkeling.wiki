@@ -26,3 +26,5 @@ deze heb ik hierna ook nog op papier uitgetekent.
 
 <img width="534" alt="Scherm­afbeelding 2023-11-03 om 11 57 35" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/f6df7195-ecdd-4fb0-b431-08e089745ffe">
 
+Deze praatplaat is gemaakt aan de hand van de laatste deel van mijn tijdlijn. Wat ik hier heb geschreven heb ik weergeven op mijn praatplaat.
+
