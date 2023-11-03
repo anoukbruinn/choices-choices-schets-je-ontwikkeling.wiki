@@ -20,3 +20,8 @@ Ik heb deze tijdlijn hierna ook nog uitgewerkt op papier.
 Ik hoop dat ik na mijn stage daar kan blijven werken als het me bevalt zodat ik kan sparen om samen met mijn vriend een huis te kopen. 
 
 <img width="650" alt="Scherm­afbeelding 2023-10-30 om 15 13 59" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/e306eb65-949e-4d40-8b7f-64c2200d51c2">
+
+deze heb ik hierna ook nog op papier uitgetekent.
+
+<img width="534" alt="Scherm­afbeelding 2023-11-03 om 11 57 35" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/f6df7195-ecdd-4fb0-b431-08e089745ffe">
+
