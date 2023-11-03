@@ -10,6 +10,10 @@ Tijdens mijn stage wil ik graag meer leren over frameworks, cms en Js. daarna wi
 
 <img width="650" alt="Scherm­afbeelding 2023-10-30 om 15 13 46" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/22c332a4-0268-4ee5-8a70-d6de2c267218">
 
+Ik heb deze tijdlijn hierna ook nog uitgewerkt op papier.
+
+<img width="765" alt="Scherm­afbeelding 2023-11-03 om 11 33 16" src="https://github.com/anoukbruinn/choices-choices-schets-je-ontwikkeling/assets/112856687/fd6afe2d-45bb-43de-b1fa-49892769423c">
+
 
 ## Waar ben ik over een jaar
 
